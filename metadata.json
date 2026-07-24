@@ -1,0 +1,6 @@
+{
+  "name": "TRADIE",
+  "description": "National Agricultural Commodity Trading Ecosystem — Mobile-first enterprise platform for lot tokenization, trading, weighment, finance, and traceability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
